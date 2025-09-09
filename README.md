@@ -44,7 +44,7 @@ Follow these steps to set up the project locally:
 
 ### 🔹 1. Clone the Repository
 ```bash
-git clone https://github.com/<your-username>/employee-management-system.git
+git clone https://github.com/PremKumar1974/Employee_Central.git
 cd employee-management-system
 ```
 
